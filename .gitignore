@@ -1,0 +1,30 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+env/
+
+# ---------- 运行产物 ----------
+*.log
+logs/
+crash_*.log
+
+# ---------- 本机配置（含设备序列号 / 内网地址，不要上传）----------
+config.json
+
+# ---------- IDE ----------
+.idea/
+.vscode/
+*.iml
+
+# ---------- 系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini

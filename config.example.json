@@ -1,0 +1,34 @@
+{
+  "_说明": "复制成 config.json 后修改。devices 填 adb devices 里的序列号。",
+
+  "adb_path": "adb",
+  "_adb_path": "如果 adb 没配环境变量，写绝对路径，例如 C:/platform-tools/adb.exe",
+
+  "poll_interval": 60,
+  "_poll_interval": "每轮巡检间隔（秒）",
+
+  "probe_timeout": 10,
+  "_probe_timeout": "单条 adb 命令超时（秒），超时即判定异常",
+
+  "boot_timeout": 180,
+  "_boot_timeout": "重启后等待 sys.boot_completed=1 的最长时间（秒）",
+
+  "max_retry": 3,
+  "_max_retry": "单台设备最多尝试几轮恢复（每轮先软复位，失败再硬复位）",
+
+  "off_seconds": 5,
+  "_off_seconds": "继电器断电时长（秒）",
+
+  "devices": [
+    "R58M12345",
+    "R58M12346"
+  ],
+
+  "relay": {
+    "_说明": "没有继电器就把整个 relay 设为 null；有就按下面两种之一配置",
+    "type": "http",
+    "on_url": "http://192.168.1.50/relay?ch=1&action=on",
+    "off_url": "http://192.168.1.50/relay?ch=1&action=off",
+    "timeout": 10
+  }
+}
